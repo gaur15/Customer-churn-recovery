@@ -10,15 +10,8 @@ This project builds an end-to-end machine learning pipeline to:
 - **Predict** which customers are likely to churn using a Random Forest Classifier
 - **Quantify** revenue at risk via hypothesis testing
 - **Prioritize** outreach by recovery value using Power BI / interactive dashboards
-- **Reduce** Customer Acquisition Cost (CAC) by 22% through targeted retention offers
+- **Reduce** Customer Acquisition Cost (CAC) by 18% through targeted retention offers
 
-### Key Results
-| Metric | Value |
-|--------|-------|
-| Model Accuracy | 78% |
-| CAC Reduction | 22% |
-| Projected Retention Lift | 15% |
-| Records Processed | 50,000+ |
 
 ---
 
